@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#efc65c" />
+    <title>New Year Countdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Khmer:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card" aria-label="New Year countdown">
+      <div class="ornament ornament-left" aria-hidden="true"></div>
+      <div class="ornament ornament-right" aria-hidden="true"></div>
+
+      <header>
+        <p class="eyebrow">COUNTDOWN TO 2027</p>
+        <h1>Happy New Year</h1>
+        <p class="subtitle">Together until the new beginning</p>
+      </header>
+
+      <section class="art" aria-label="Couple celebrating New Year">
+        <div class="sun" aria-hidden="true"></div>
+        <div class="temple" aria-hidden="true">
+          <div class="tower tower-left"><span></span></div>
+          <div class="tower tower-center"><span></span></div>
+          <div class="tower tower-right"><span></span></div>
+          <div class="base"></div>
+        </div>
+
+        <div class="couple" aria-hidden="true">
+          <div class="person person-left">
+            <div class="hair"></div>
+            <div class="head">
+              <div class="ear left-ear"></div>
+              <div class="ear right-ear"></div>
+              <div class="eye eye-left"></div>
+              <div class="eye eye-right"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+            <div class="skirt"></div>
+            <div class="arm"></div>
+          </div>
+          <div class="person person-right">
+            <div class="hair"></div>
+            <div class="head">
+              <div class="ear left-ear"></div>
+              <div class="ear right-ear"></div>
+              <div class="eye eye-left"></div>
+              <div class="eye eye-right"></div>
+              <div class="smile"></div>
+            </div>
+            <div class="body"></div>
+            <div class="skirt"></div>
+            <div class="arm"></div>
+          </div>
+          <div class="hands"></div>
+        </div>
+
+        <div class="ground" aria-hidden="true"></div>
+      </section>
+
+      <section class="countdown" aria-live="polite">
+        <div class="time-block">
+          <strong id="days">000</strong>
+          <span>Days</span>
+        </div>
+        <div class="time-block">
+          <strong id="hours">00</strong>
+          <span>Hours</span>
+        </div>
+        <div class="time-block">
+          <strong id="minutes">00</strong>
+          <span>Minutes</span>
+        </div>
+        <div class="time-block">
+          <strong id="seconds">00</strong>
+          <span>Seconds</span>
+        </div>
+      </section>
+
+      <p class="date"><span>31</span> December <span>2026</span></p>
+      <button class="preview-button" id="preview-midnight" type="button">Preview midnight</button>
+    </main>
+
+    <div class="midnight" id="midnight" aria-hidden="true">
+      <canvas id="fireworks" aria-hidden="true"></canvas>
+      <div class="midnight-message">
+        <p>Happy</p>
+        <h2>New Year 2027</h2>
+      </div>
+
+      <div class="gift-stage" aria-label="Opening New Year box">
+        <div class="box-shadow"></div>
+        <div class="gift-box">
+          <div class="gift-lid">
+            <div class="lid-ribbon"></div>
+          </div>
+          <div class="box-base">
+            <div class="box-ribbon"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <article class="letter" id="letter">
+        <label for="new-year-message">A little love note for my princess</label>
+        <textarea id="new-year-message" maxlength="500" placeholder="Write a sweet wish for the year ahead...">Dear my princess,
+
+As we welcome 2027, thank you for beginning this beautiful journey with me. You are the sweetest part of my life and the most beautiful thing that has ever happened to me. I hope our new year is filled with laughter, love, and many more precious memories together.
+
+សូមជូនពរឲ្យឆ្នាំថ្មីនេះ នាំមកនូវសេចក្តីសុខ សុភមង្គល សុខភាពល្អ និងជោគជ័យគ្រប់ភារកិច្ច។ សូមឲ្យយើងមានស្នាមញញឹម និងក្តីស្រឡាញ់ជាមួយគ្នាជារៀងរហូត។
+
+With all my love,</textarea>
+        <div class="letter-actions">
+          <button id="save-message" type="button">Save my wish</button>
+          <button id="close-midnight" type="button">Close</button>
+        </div>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
